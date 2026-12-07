@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaykumar707941-ctrl.github.io/gyan-orbit-learning/sitemap.xml

@@ -1,0 +1,13 @@
+{
+  "version": "a13f69477919511ec65868f93562d6bb4e49d3d6716e9b9f133ae4ed4aab319f",
+  "catalog": "/content/v1/catalog.json",
+  "classes": {
+    "6": "/content/v1/classes/6.json",
+    "7": "/content/v1/classes/7.json",
+    "8": "/content/v1/classes/8.json",
+    "9": "/content/v1/classes/9.json",
+    "10": "/content/v1/classes/10.json",
+    "11": "/content/v1/classes/11.json",
+    "12": "/content/v1/classes/12.json"
+  }
+}
